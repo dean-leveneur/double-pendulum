@@ -7,6 +7,12 @@ Le notebook `double_pendulum.ipynb` simule le système en résolvant numériquem
 - outils d'analyse : diagramme de bifurcation, temps de retournement, exposant de Lyapunov ;
 - étude paramétrique.
 
+## Démo
+
+Animation du double pendule (angles initiaux 110 et 90 degrés), extraite de la vidéo du dépôt.
+
+![Démo double pendule](assets/double-pendulum-demo.gif)
+
 ## Lancement
 
 Ouvrir et exécuter le notebook `double_pendulum.ipynb` (Python, NumPy, SciPy, Matplotlib). Intégration numérique par Runge-Kutta 4.
